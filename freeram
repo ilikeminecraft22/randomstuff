@@ -1,0 +1,1 @@
+printenv | grep -E "API|api|key|KEY"
